@@ -4,9 +4,9 @@
 ! Expires: 12 Hours
 ! Description: 上游广告/隐私域名合并 + 本仓库手写规则，DNS 层规则
 ! 上游: AdRules Lite、混合规则、ADgk、anti-AD、混合规则(精简)、DD-AD、大萌主、AdRules DNS、秋风 AWAvenue、5-whys Medium、GOODBYEADS、AdGuard DNS
-! Version: 2026-11-26 23:55:23（北京时间）
-! Total count: 478890
-! Build: 4c62f261e8eb
+! Version: 2026-11-27 05:44:56（北京时间）
+! Total count: 478899
+! Build: fd2e102055dc
 ! 元素隐藏 / CSS 选择器规则在 rules-cosmetic.txt
 *.damoh.tv2.no/$replace=/(<VAST[\s\S]*?>)[\s\S]*<\/VAST>/\$1<\/VAST>/
 *.pop.js^$script
@@ -29702,6 +29702,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||adserver.creative-asia.com^
 ||adserver.creative.com^
 ||adserver.creativeinspire.com^
+||adserver.ctrip.com^
 ||adserver.darnell.com^
 ||adserver.dayrates.com^
 ||adserver.db.lv^
@@ -30031,6 +30032,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||adservice.aiyouaiyou.cn^
 ||adservice.aliexpress.com^
 ||adservice.com^
+||adservice.ctrip.com^
 ||adservice.google.
 ||adservice.google.*$domain=123link.pw|ccbluex.net|ctrlv.link|marie-claire.es|miarevista.es|muyinteresante.es|serpadres.es|tubia.com,important,redirect=nooptext,xmlhttprequest
 ||adservice.google.*$domain=973espn.com|espn1420.com|viki.com,important,redirect=noopjs,script
@@ -32009,6 +32011,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||adx.com.ru^
 ||adx.com.ru^$third-party
 ||adx.cqsjd.xyz^
+||adx.ctrip.com^
 ||adx.digitalmatter.services^
 ||adx.dlads.cn^
 ||adx.domobcdn.com^
@@ -41958,6 +41961,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||analytics.ct-wiechert.de^
 ||analytics.ctbuh.org^
 ||analytics.ctpx.secureworks.com^
+||analytics.ctrip.com^
 ||analytics.cts-strasbourg.eu^
 ||analytics.ctshop.rs^
 ||analytics.ctu.cz^
@@ -102367,6 +102371,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||crash.163.com^
 ||crash.browser.qq.com^
 ||crash.bugsplat.com^
+||crash.ctrip.com^
 ||crash.data.v2.mgtv.com^
 ||crash.eden-daoc.net^
 ||crash.gboxlab.com^
@@ -239600,6 +239605,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||m9ylqs5rn.com^
 ||ma-ad-lgsmartad-com.aws-prd.net^
 ||ma-adx.ctrip.com^
+||ma-adx.trip.com^
 ||ma-analytics.airbank.cz^
 ||ma-analytics.refinerygroup.co.uk^
 ||ma-autoteile.de^
@@ -374863,6 +374869,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||ssp.chaohutechan.com^
 ||ssp.cibn.starschina.com^
 ||ssp.cloooud.com^
+||ssp.ctrip.com^
 ||ssp.daxueshengqiandai.com^
 ||ssp.dmpdsp.com^
 ||ssp.dzh.com.cn^
@@ -421581,6 +421588,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||tracking.bloomingbabies.co^
 ||tracking.blt.se^
 ||tracking.blueforce.ch^
+||tracking.bmkt.trip.com^
 ||tracking.bnpparibas.fr^
 ||tracking.bnppre.fr^
 ||tracking.boardoftheworld.com^
@@ -421638,6 +421646,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||tracking.brgeneral.org^
 ||tracking.brice.fr^
 ||tracking.broadpeak.io^
+||tracking.bsvc.trip.com^
 ||tracking.bt-blue.com^
 ||tracking.bt.se^
 ||tracking.buecherhallen.de^

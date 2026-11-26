@@ -1162,3 +1162,25 @@ scoregg.com##.float-modal
 ||zeus.ad.intl.xiaomi.com^
 ||zeus.ad.xiaomi.com^
 
+
+#携程 广告 / 统计埋点
+#来源：1Hosts Lite / anti-AD 等规则库的共识条目 + 证书日志(crt.sh) + 实际 DNS 解析确认
+#ADX / SSP 广告交易平台、广告投放服务
+||adx.ctrip.com^
+||ssp.ctrip.com^
+||ma-adx.ctrip.com^
+||ma-adx.trip.com^
+||jr-ad.ctrip.com^
+||adserver.ctrip.com^
+||adservice.ctrip.com^
+#用户行为埋点 / 展示广告统计
+||analytics.ctrip.com^
+||u.ctrip.com^
+#UBT 用户行为追踪、营销追踪上报
+||ubt-sgp.trip.com^
+||chloro.trip.com^
+||tracking.bmkt.trip.com^
+||tracking.bsvc.trip.com^
+#崩溃上报（拦了不影响功能，纯粹减少上报）
+||crash.ctrip.com^
+||crash.trip.com^

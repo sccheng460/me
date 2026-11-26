@@ -1,0 +1,20 @@
+# 反白名单：即使上游白名单无条件放行这些域，也照样拦。
+#
+# 背景：上游的 allow 列表里有一批 @@||doubleclick.net^、@@||googlesyndication.com^
+# 这种整域放行，理由是"某些网站的广告位要用"。但你装 AdGuard Home 就是为了拦它们，
+# 光靠上游白名单会把最经典的广告域全捞回来。
+#
+# 这里写的域名会：
+#   1. 不参与"被误拦就剔除"的判断
+#   2. 对应的 @@||域名^ 整域白名单条目会从 allow.txt 里去掉
+# 想让某个域名恢复放行：把这行删掉或前面加 #
+
+doubleclick.net
+googlesyndication.com
+googleadservices.com
+gdt.qq.com
+tanx.com
+alimama.com
+umeng.com
+cnzz.com
+miaozhen.com
